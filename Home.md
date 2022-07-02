@@ -30,6 +30,11 @@
 
 [开发日志](https://github.com/lzcxt/my-cpp-doc/wiki/开发日志)
 
+# 开发工具
+
+* QT：5.12.12_msvc2017
+* Visual Studio 2017
+
 # 人员配置
 
 | 人员 |   角色       |       分工             |
