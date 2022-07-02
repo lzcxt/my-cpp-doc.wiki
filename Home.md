@@ -1,4 +1,3 @@
-Welcome to the my-cpp-doc wiki!
 
 # 日程安排
 
