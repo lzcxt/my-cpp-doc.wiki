@@ -8,6 +8,7 @@
 | 第二轮迭代   |   2 (day78)         |
 | 第三轮迭代   |   2 (day9 - 10) |
 
+[开发日志](https://github.com/lzcxt/my-cpp-doc/wiki/开发日志)
 
 # 人员配置
 
