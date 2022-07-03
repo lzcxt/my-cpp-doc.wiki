@@ -73,7 +73,8 @@
 ### Common 层完成情况
 * Common 层包含 Class 类表示其它三层间数据交换所需要的形式。
 
-<img src="https://user-images.githubusercontent.com/29557829/177031205-a9500c8b-0c53-40b6-89a7-2990dc19472d.jpg" width="400"/>
+### 第一轮迭代结果
+<img src="https://user-images.githubusercontent.com/29557829/177031205-a9500c8b-0c53-40b6-89a7-2990dc19472d.jpg" width="200"/>
 
 
 # 第二轮迭代（计划）（7.3 - 7.4）
