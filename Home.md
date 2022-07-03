@@ -75,7 +75,9 @@
 
 ### 第一轮迭代结果
 <img src="https://user-images.githubusercontent.com/29557829/177031205-a9500c8b-0c53-40b6-89a7-2990dc19472d.jpg" width="200"/>
-这是对[test/round_1/test1_singlefile.cpp](https://github.com/lzcxt/my-cpp-doc/blob/main/test/round_1/test1_singlefile.cpp)的读取结果
+
+这是 [test/round_1/test1_singlefile.cpp](https://github.com/lzcxt/my-cpp-doc/blob/main/test/round_1/test1_singlefile.cpp) 的读取结果。
+图中凌乱的箭头表示类的继承关系。
 
 # 第二轮迭代（计划）（7.3 - 7.4）
 
