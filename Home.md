@@ -70,6 +70,9 @@
 * View-Model 层的 parser 调用 Model 层的 CppFileContent 来解析内容。
 * CppFileContent 首先将文件内容的词素进行分割，然后利用有限状态自动机来读取类的继承关系。
 
+### Common 层完成情况
+* Common 层包含 Class 类表示其它三层间数据交换所需要的形式。
+
 # 第二轮迭代（计划）（7.3 - 7.4）
 
 ### 目标
