@@ -74,6 +74,8 @@
 * Common 层包含 Class 类表示其它三层间数据交换所需要的形式。
 
 ### 第一轮迭代结果
+<img src="https://user-images.githubusercontent.com/29557829/177031425-55ff8113-e7c5-4db7-8c4f-5f0483a093db.png" width="200"/>
+
 <img src="https://user-images.githubusercontent.com/29557829/177031205-a9500c8b-0c53-40b6-89a7-2990dc19472d.jpg" width="200"/>
 
 这是 [test/round_1/test1_singlefile.cpp](https://github.com/lzcxt/my-cpp-doc/blob/main/test/round_1/test1_singlefile.cpp) 的读取结果。
