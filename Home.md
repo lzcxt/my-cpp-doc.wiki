@@ -5,7 +5,9 @@
 并且支持简单的交互（如：鼠标悬停显示详细信息，鼠标单击进入进一步说明）
 来辅助程序员理解代码逻辑结构。
 
-<img src="https://user-images.githubusercontent.com/29557829/177030052-2afc6cd2-b4e2-437e-9898-e6eebeaf8206.jpg" alt="参考效果图" width="500"/>
+目标效果参考图：
+
+<img src="https://user-images.githubusercontent.com/29557829/177030052-2afc6cd2-b4e2-437e-9898-e6eebeaf8206.jpg" alt="参考效果图" width="400"/>
 
 ### 需求分析
 开发过程中，程序架构描述的越清晰，程序员之间的合作就会越便利；
